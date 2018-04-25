@@ -202,13 +202,13 @@ hdiutil convert ~/Desktop/InstallSystem.dmg -format UDTO -o ~/Desktop/HighSierra
 ```
 You should get something like this:
 
-![](https://i2.wp.com/tylermade.net/wp-content/uploads/2017/10/2017-10-04_16-28-35.png?resize=566%2C297&ssl=1)
-![](https://i2.wp.com/tylermade.net/wp-content/uploads/2017/10/2017-10-04_16-28-57.png?resize=568%2C168&ssl=1)
+[[/images/grid/high_sierra_1.png]]
+[[/images/grid/high_sierra_2.png]]
 
 You should now have a file called HighSierra.iso.cdr on your Desktop folder, rename it to HighSierra.iso, and you're good to go.
 
-![](https://i0.wp.com/tylermade.net/wp-content/uploads/2017/10/2017-10-04_16-29-24.png?resize=170%2C141&ssl=1)
-![](https://api.media.atlassian.com/file/65798675-88a3-4c9b-956d-d8fca30ecf36/binary?token=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiI2Zjg3NTkwYS1mNGI2LTQxNDQtYTc3Mi04MGQ4MWZjZWM0ZTciLCJhY2Nlc3MiOnsidXJuOmZpbGVzdG9yZTpmaWxlOjY1Nzk4Njc1LTg4YTMtNGM5Yi05NTZkLWQ4ZmNhMzBlY2YzNiI6WyJyZWFkIl19LCJleHAiOjE1MjQyMTkxMjYsIm5iZiI6MTUyNDIxNjA2Nn0.3gBkzlJn-j2ypWSYgkcsB4rPURfcMRax0-9u8Pa-tJU&client=6f87590a-f4b6-4144-a772-80d81fcec4e7&name=image2017-11-10_13-37-12.png&max-age=2940)
+[[/images/grid/high_sierra_3.png]]
+[[/images/grid/high_sierra_4.png]]
 
  - Window10 (64 bits) (Download at https://www.microsoft.com/en-gb/software-download/windows10ISO)
  - An account to sign up for Windows 10 Insider Program (example@outlook.com)
@@ -229,14 +229,14 @@ You should now have a file called HighSierra.iso.cdr on your Desktop folder, ren
      - In Network Tab, choose Bridged Adapter, then in advanced option, choose Allow All for Promiscuous Mode.
      - OK.
 
-![](https://i.stack.imgur.com/FeVNB.png)
+[[/images/grid/VMsetting.png]]
 
 #### For Ubuntu 16.04 and Windows 10:
 * Start up the VM, and follow the installation instructions as usual.
 * For updating to Windows 10 Insider:
    * Open up Windows Update, at the end on the left you should see the Insider Preview program
 
-![](https://tr1.cbsistatic.com/hub/i/r/2017/10/13/873532b2-14ba-4f8a-9682-5876631958b5/resize/770x/6601e17e145db06af602b08d24ed305b/insider5.png)
+[[/images/grid/insider.png]]
 
    * Click on that, and it will ask you to link to an Microsoft account, then choose Active Developments, then Fast, OK.
    * The VM will need to restart. Open Windows Update setting and update the OS to Insider Preview, this can take a while.
@@ -244,18 +244,18 @@ You should now have a file called HighSierra.iso.cdr on your Desktop folder, ren
 #### For HighSierra, it can be a little bit trickier:
 * Start up the VM, it will take you to MacOS Utilities Menu, open up the Disk Utility.
 
-![](https://api.media.atlassian.com/file/fca2fd51-983b-46ee-a575-d70938f46f74/binary?token=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiI2Zjg3NTkwYS1mNGI2LTQxNDQtYTc3Mi04MGQ4MWZjZWM0ZTciLCJhY2Nlc3MiOnsidXJuOmZpbGVzdG9yZTpmaWxlOmZjYTJmZDUxLTk4M2ItNDZlZS1hNTc1LWQ3MDkzOGY0NmY3NCI6WyJyZWFkIl19LCJleHAiOjE1MjQyMTkxMjYsIm5iZiI6MTUyNDIxNjA2Nn0.b5Uc10hvzC3dDNJND48BBQ8B4V4sdDZVMuNoOihFsNc&client=6f87590a-f4b6-4144-a772-80d81fcec4e7&name=image2017-11-10_14-44-2.png&max-age=2940)
+[[/images/grid/MacUtilities.png]]
 
 * You will not see the virtual hard disk that you created, on the top menu, click on View → Show all devices, then you will see it.
 * Select the virtual hard disk, then Erase.
 
-![](https://api.media.atlassian.com/file/6867546c-7f25-4e07-8e0b-97029944d8e5/image?token=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiI2Zjg3NTkwYS1mNGI2LTQxNDQtYTc3Mi04MGQ4MWZjZWM0ZTciLCJhY2Nlc3MiOnsidXJuOmZpbGVzdG9yZTpmaWxlOjY4Njc1NDZjLTdmMjUtNGUwNy04ZTBiLTk3MDI5OTQ0ZDhlNSI6WyJyZWFkIl19LCJleHAiOjE1MjQyMTkxMjYsIm5iZiI6MTUyNDIxNjA2Nn0.enXi_ci9eD2qW7U6LlmM3ljyvfiO551ZFWrEaSbILi0&client=6f87590a-f4b6-4144-a772-80d81fcec4e7&name=image2017-11-10_14-47-12.png&max-age=2940&width=724&height=400)
+[[/images/grid/MacUtilities2.png]]
 
 * Input the name you want for it, then Erase. Then close down the Disk Utility to go back to MacOS Utilities, choose install MacOS and proceed with the instructions.
 * When the installation is finish, and the VM reopened the MacOS Utilities, shut it down. Go back to the Setting in VirtualBox, eject the HighSierra.iso from the optical drive, then start it up again.
 * The VM will show something like this:
 
-![](https://user-images.githubusercontent.com/611415/31322594-f66731fe-ac9a-11e7-9ea9-9ddd5e52b2f5.png)
+[[/images/grid/MacCMD.png]]
 
 * Don't worry, type "fs1:", Enter, if it shows FS1> instead of Shell> , you are OK. Next, type in these commands:
 ```
