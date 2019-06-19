@@ -1,3 +1,5 @@
+This scorecard is for KITE 1.0 only.
+
 ## A. Setup the score card
 
 Similar to [setup of the dashboard](https://github.com/webrtc/KITE/wiki/KITE-dashboard#a-setup-the-dashboard).
