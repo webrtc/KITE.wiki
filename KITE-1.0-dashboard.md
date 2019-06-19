@@ -1,3 +1,6 @@
+This dashboard is for [KITE 1.0](https://github.com/webrtc/KITE/tree/kite-1.0) only.
+
+
 You can check out the [current public facing KITE dashboad](https://kiteboard.herokuapp.com/dashboard).
 
 ## A. Setup the Dashboard
